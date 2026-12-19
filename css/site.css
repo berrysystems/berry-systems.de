@@ -166,3 +166,11 @@ section { padding: 76px 0; }
 
 /* Früher eingeblendet, jetzt einfach sichtbar */
 .reveal { opacity: 1; }
+
+/* Einwilligungs-Banner (js/consent.js) */
+.consent { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 50; max-width: 720px; margin: 0 auto; background: #fff; border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 10px 30px -12px rgba(34, 35, 43, .35); padding: 18px 20px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
+.consent p { margin: 0; flex: 1 1 360px; font-size: 17px; color: var(--soft); line-height: 1.5; }
+.consent-actions { display: flex; gap: 10px; }
+/* Beide Knöpfe bewusst gleich gestaltet: Ablehnen ist so leicht wie Zustimmen. */
+.consent button { min-height: 46px; min-width: 120px; padding: 0 18px; border-radius: 4px; border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink); font: 500 18px var(--sans); cursor: pointer; }
+.consent button:hover { background: #3E4C92; }
