@@ -3,6 +3,6 @@
 Webauftritt von Berry Systems: Startseite, Nagelfest-Produktseite, Impressum und Datenschutzerklärungen.
 Statische Seiten, bereitgestellt über GitHub Pages (Domain in `CNAME`).
 
-- Keine externen Einbindungen, keine Cookies, kein Tracking. Animationen respektieren „Bewegung reduzieren“.
+- Keine externen Einbindungen, keine Cookies, kein Tracking.
 - Datenschutzerklärung der App Nagelfest (für die Play Console): `nagelfest/datenschutz.html`
-- Schriften: Bricolage Grotesque und Instrument Serif, SIL Open Font License 1.1 (`fonts/*OFL.txt`)
+- Schriften: Alegreya und Alegreya Sans, SIL Open Font License 1.1 (`fonts/*OFL.txt`)
