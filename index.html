@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="de" class="no-js">
+<html lang="de" class="no-js" data-datenschutz="datenschutz.html">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0E0F13">
+<meta name="theme-color" content="#F5F1E8">
 <title>Berry Systems · Tim Militz, Softwareentwicklung in Wiehl</title>
 <meta name="description" content="Ich entwickle Android-Apps, Web-Anwendungen und Automatisierungen für Betriebe, die mit Standardsoftware nicht weiterkommen. Fair und bezahlbar, aus Wiehl im Oberbergischen.">
 <link rel="icon" href="img/berry-systems-logo.png">
@@ -42,14 +42,14 @@
 
 <header class="site-head">
   <div class="bar">
-    <a class="brand" href="./"><img src="img/berry-b-180.png" alt="" width="26" height="34">Berry Systems</a>
+    <a class="brand" href="./"><img src="img/berry-b-180.png" alt="" width="24" height="31">Berry Systems</a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menü</button>
     <nav class="menu" id="menu">
       <a href="#leistungen">Leistungen</a>
-      <a href="#nagelfest">Referenzen</a>
+      <a href="#nagelfest">Nagelfest</a>
+      <a href="#projekte">Projekte</a>
       <a href="#workshops">KI-Workshops</a>
-      <a href="#ablauf">Ablauf</a>
-      <a href="#fragen">Fragen</a>
+      <a href="#ablauf">Arbeitsweise</a>
       <a class="contact" href="#kontakt">Kontakt</a>
     </nav>
   </div>
@@ -57,146 +57,134 @@
 
 <main>
 
+  <!-- Foto: sobald eines da ist, class="hero with-photo" setzen und die figure unten einkommentieren.
+       Am besten ein echtes Bild am Arbeitsplatz oder beim Kunden, kein Studioporträt. -->
   <div class="hero">
     <div class="wrap">
       <div>
-        <p class="byline">Tim Militz · Softwareentwicklung · Wiehl</p>
-        <h1>Ich baue Software für Betriebe, die mit Standardlösungen nicht weiterkommen.</h1>
-        <p class="lead">Android-Apps, Web-Anwendungen und Automatisierungen. Gebaut für den echten Arbeitsalltag,
-          fair im Preis und mit einem Ansprechpartner, der den Code selbst schreibt.</p>
+        <h1>Hallo, ich bin Tim. Ich schreibe Software für Betriebe, bei denen <em>Standard</em> nicht passt.</h1>
+        <p class="lead">Meistens sind das Android-Apps, Web-Anwendungen oder Automatisierungen. Ich sitze in Wiehl im
+          Oberbergischen und arbeite mit Kunden in ganz Deutschland. Wenn Sie mit mir sprechen, sprechen Sie mit dem,
+          der den Code auch schreibt.</p>
         <div class="actions">
           <a class="btn" href="#kontakt">Projekt anfragen</a>
-          <a class="textlink" href="#nagelfest">Ein Beispiel ansehen</a>
+          <a class="textlink" href="#nagelfest">oder erst ein Beispiel ansehen</a>
         </div>
       </div>
-      <figure class="shots">
-        <img class="paper" src="img/nagelfest-rechnung-pdf.webp" alt="Rechnung als PDF aus der App Nagelfest, mit Musterdaten" width="900" height="1273">
-        <div class="frame"><img src="img/nagelfest-erfassen.webp" alt="Nagelfest: Leistung erfassen für zwei Pferde, Beschlag rundum ausgewählt" width="540" height="1200"></div>
-        <figcaption>Aus Nagelfest, mit Musterdaten</figcaption>
+      <!--
+      <figure class="portrait">
+        <img src="img/tim.webp" alt="Tim Militz am Schreibtisch" width="800" height="1000">
+        <figcaption>Wiehl, im Büro</figcaption>
       </figure>
+      -->
     </div>
   </div>
 
+  <hr class="rule">
+
   <section id="warum">
-    <div class="wrap why solo">
-      <!-- Foto folgt: wieder einblenden und "solo" oben entfernen, sobald ein Bild da ist.
-      <div class="photo-slot reveal" role="img" aria-label="Platz für ein Foto">Foto folgt</div>
-      -->
-      <div class="text reveal">
-        <p class="label">Warum ich das mache</p>
-        <h2>Gute Software sollte sich jeder Betrieb leisten können.</h2>
-        <p>Mich reizen Aufgaben, für die es noch keine passende Lösung gibt. Dieses Knobeln, bis etwas wirklich
-          funktioniert, macht mir Spaß.</p>
-        <p>Und mich stört, dass maßgeschneiderte Software oft nur für große Firmen bezahlbar ist. Mit Berry Systems
-          möchte ich faire und günstige Software für kleine Betriebe verfügbar machen. Ohne aufgeblähte
-          Projekte.</p>
-        <p class="sign">Tim Militz</p>
+    <div class="wrap why">
+      <div class="prose">
+        <h2>Warum ich das mache</h2>
+        <p>Mich reizen Aufgaben, für die es noch keine passende Lösung gibt. Ich knoble gern so lange, bis etwas
+          wirklich funktioniert.</p>
+        <p>Was mich stört: Maßgeschneiderte Software ist oft nur für große Firmen bezahlbar. Mit Berry Systems will ich
+          das ändern und kleinen Betrieben gute Software zu fairen Preisen anbieten, in überschaubaren Projekten statt
+          in monatelangen Großvorhaben.</p>
+      </div>
+      <aside>Gute Software sollte sich jeder Betrieb leisten können.</aside>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section id="leistungen">
+    <div class="wrap split">
+      <h2>Was ich baue</h2>
+      <div class="services">
+        <p><strong>Android-Apps</strong> für alle, die mit dem Handy arbeiten und nicht am Schreibtisch. Die Knöpfe sind
+          groß, die App läuft auch ohne Netz und die Daten liegen verschlüsselt auf dem Gerät. Typische Aufgaben sind
+          Leistungen beim Kunden erfassen und abrechnen, Spracheingabe oder Messgeräte per Bluetooth auslesen.</p>
+        <p><strong>Web-Anwendungen und Webseiten</strong>, etwa ein internes Werkzeug, das die Excel-Liste ablöst, ein
+          Portal für Kunden oder Mitarbeiter oder eine schlanke Firmenwebseite ohne Tracking. Wenn Sie schon ein System
+          haben, binde ich es an.</p>
+        <p><strong>Automatisierung und KI</strong> überall dort, wo sie Ihnen wirklich Zeit spart: Anfragen vorsortieren,
+          Shop und Warenwirtschaft verbinden, Texte vorbereiten. Was dabei passiert, bleibt nachvollziehbar, und die
+          Entscheidung treffen Sie. Wer im Team selbst lernen will, mit KI umzugehen, findet weiter unten meine
+          <a href="#workshops">Workshops</a>.</p>
       </div>
     </div>
   </section>
 
-  <section id="leistungen">
-    <div class="wrap">
-      <div class="split">
-        <div><p class="label">Leistungen</p><h2>Was ich baue</h2></div>
-        <ul class="services">
-          <li class="reveal">
-            <span class="no">01</span>
-            <div><h3>Android-Apps</h3><p>Für Leute, die mit dem Handy arbeiten statt am Schreibtisch. Große Bedienelemente,
-              offline nutzbar, Daten verschlüsselt auf dem Gerät.</p></div>
-            <div class="ex"><b>Zum Beispiel</b>Erfassen und abrechnen beim Kunden, Spracheingabe, Geräte per Bluetooth auslesen</div>
-          </li>
-          <li class="reveal">
-            <span class="no">02</span>
-            <div><h3>Web-Anwendungen und Webseiten</h3><p>Interne Werkzeuge statt Excel-Listen, Portale für Kunden und
-              Mitarbeiter, schlanke Firmenwebseiten ohne Tracking.</p></div>
-            <div class="ex"><b>Zum Beispiel</b>Auftragsverwaltung, Kundenportal, Anbindung an bestehende Systeme</div>
-          </li>
-          <li class="reveal">
-            <span class="no">03</span>
-            <div><h3>Automatisierung und KI</h3><p>Wiederkehrende Abläufe automatisieren und KI dort einsetzen, wo sie
-              spürbar Zeit spart. Nachvollziehbar, und das letzte Wort haben Sie.</p></div>
-            <div class="ex"><b>Zum Beispiel</b>Anfragen vorsortieren, Shop und Warenwirtschaft verbinden, Texte vorbereiten.
-              Für Ihr Team auch als <a href="#workshops">KI-Workshop</a>.</div>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </section>
+  <hr class="rule">
 
   <section id="nagelfest">
     <div class="wrap">
-      <div class="ref-head reveal">
-        <div><p class="label">Referenz</p><h2>Nagelfest, eine Rechnungs-App für Hufschmiede</h2></div>
-        <p>Entstanden zusammen mit einem Hufschmied, der sie täglich nutzt. Er erfasst seine Arbeit direkt im Stall,
-          oft ohne Netz, und schreibt die Rechnung gleich nach dem Termin.</p>
-      </div>
+      <h2>Ein Beispiel: Nagelfest</h2>
+      <p class="ref-intro">Nagelfest ist eine Rechnungs-App für Hufschmiede. Ich habe sie zusammen mit einem Hufschmied
+        entwickelt, der sie jeden Tag benutzt. Er erfasst seine Arbeit direkt im Stall, oft ohne Netz, und schreibt die
+        Rechnung gleich nach dem Termin.</p>
       <div class="gallery">
-        <figure class="reveal">
+        <figure>
           <div class="frame"><img src="img/nagelfest-erfassen.webp" alt="Leistung erfassen: zwei Pferde und Beschlag rundum ausgewählt, 300 Euro" width="540" height="1200" loading="lazy"></div>
-          <figcaption><b>Erfassen</b>Pferde und Leistungen antippen, fertig.</figcaption>
+          <figcaption><b>Erfassen.</b> Pferde und Leistungen antippen, speichern.</figcaption>
         </figure>
-        <figure class="reveal">
+        <figure>
           <div class="frame"><img src="img/nagelfest-rechnung.webp" alt="Ausgestellte Rechnung 2026-014 über 312 Euro mit Zahlungsstatus" width="540" height="1200" loading="lazy"></div>
-          <figcaption><b>Ausstellen</b>Nummer, Sperre und Zahlungsstatus kommen von selbst.</figcaption>
+          <figcaption><b>Ausstellen.</b> Rechnungsnummer, Sperre und Zahlungsstatus setzt die App selbst.</figcaption>
         </figure>
-        <figure class="reveal">
+        <figure>
           <img class="pdf" src="img/nagelfest-rechnung-pdf.webp" alt="Rechnung 2026-014 als PDF nach DIN 5008 mit GiroCode" width="900" height="1273" loading="lazy">
-          <figcaption><b>Das Ergebnis</b>PDF nach DIN 5008 mit GiroCode, zusätzlich als E-Rechnung.</figcaption>
+          <figcaption><b>Das Ergebnis.</b> Ein PDF nach DIN 5008 mit GiroCode, dazu die E-Rechnung. (Alles Musterdaten.)</figcaption>
         </figure>
       </div>
-      <ul class="facts">
-        <li class="reveal"><b>Rechtlich sauber</b>Pflichtangaben werden vor dem Ausstellen geprüft, ausgestellte Rechnungen sind gesperrt, Korrektur nur per Storno.</li>
-        <li class="reveal"><b>Ohne Konto und Cloud</b>Alles bleibt verschlüsselt auf dem Handy. Die App hat keinen Internetzugang.</li>
-        <li class="reveal"><b>Gründlich getestet</b>238 automatische Tests laufen bei jeder Änderung.</li>
-      </ul>
-      <p class="ref-more"><a href="nagelfest/">Mehr zu Nagelfest</a></p>
+      <div class="prose">
+        <p>Bevor eine Rechnung rausgeht, prüft die App die Pflichtangaben. Danach ist die Rechnung gesperrt und lässt sich
+          nur noch stornieren. Ein Konto oder eine Cloud gibt es nicht: Alles liegt verschlüsselt auf dem Handy, die App
+          hat nicht einmal Internetzugang. Bei jeder Änderung am Code laufen 238 automatische Tests.</p>
+        <p class="ref-more"><a href="nagelfest/">Mehr über Nagelfest</a></p>
+      </div>
     </div>
   </section>
 
+  <hr class="rule">
+
   <section id="projekte">
     <div class="wrap">
-      <div class="ref-head reveal">
-        <div><p class="label">Weitere Projekte</p><h2>Was ich sonst gebaut habe</h2></div>
-        <p class="projects-intro">Apps für Android und iOS, Shopify-Apps für Online-Händler und Werkzeuge fürs
-          Smart Home. Manche für Kunden, manche aus eigenem Antrieb.</p>
-      </div>
+      <h2>Was ich sonst gebaut habe</h2>
+      <p class="prose" style="color: var(--soft)">Manches für Kunden, manches aus eigenem Antrieb.</p>
       <ul class="projects">
-        <li class="project reveal">
-          <p class="kind">Shopify-App · Kundenprojekt</p>
-          <h3>Sync-2-Otto</h3>
-          <p>Entwickelt für <span class="client">Lebensquelle Plus</span>: Produkte, Bestände und Bestellungen laufen
-            automatisch zwischen Shopify und dem Otto Marktplatz hin und her, GPSR-konform und mit Kategorie-Zuordnung.</p>
-          <p class="go"><a href="https://app.lebensquelle-plus.de/" rel="noopener">app.lebensquelle-plus.de</a></p>
+        <li class="project">
+          <div><h3>Sync-2-Otto</h3><p class="kind">Shopify-App, Kundenprojekt</p></div>
+          <div class="desc"><p>Für <span class="client">Lebensquelle Plus</span> gebaut: Produkte, Bestände und Bestellungen
+            laufen automatisch zwischen Shopify und dem Otto Marktplatz hin und her, GPSR-konform und mit
+            Kategorie-Zuordnung.</p>
+            <p class="go"><a href="https://app.lebensquelle-plus.de/" rel="noopener">app.lebensquelle-plus.de</a></p></div>
         </li>
-        <li class="project reveal">
-          <p class="kind">Shopify-App</p>
-          <h3>CookieShield</h3>
-          <p>Cookie-Einwilligung für Shopify-Shops, damit Händler die Zustimmung ihrer Besucher sauber einholen.</p>
+        <li class="project">
+          <div><h3>CookieShield</h3><p class="kind">Shopify-App</p></div>
+          <div class="desc"><p>Cookie-Einwilligung für Shopify-Shops, damit Händler die Zustimmung ihrer Besucher sauber
+            einholen.</p></div>
         </li>
-        <li class="project reveal">
-          <p class="kind">Android · Kotlin</p>
-          <h3>REPS</h3>
-          <p>Trainingstagebuch fürs Fitnessstudio: Sätze, Wiederholungen und Gewichte schnell erfassen, auch offline.
-            Ohne Werbung, ohne Tracking.</p>
-          <p class="go"><a href="reps/">Zur App-Seite</a></p>
+        <li class="project">
+          <div><h3>REPS</h3><p class="kind">Android, Kotlin</p></div>
+          <div class="desc"><p>Trainingstagebuch fürs Fitnessstudio. Sätze, Wiederholungen und Gewichte sind schnell
+            eingetragen, auch offline, und es gibt weder Werbung noch Tracking.</p>
+            <p class="go"><a href="reps/">Zur App-Seite</a></p></div>
         </li>
-        <li class="project reveal">
-          <p class="kind">Android und iOS · Flutter</p>
-          <h3>Luné</h3>
-          <p>Zyklus-Tracker, bei dem Datenschutz an erster Stelle steht. Gesundheitsdaten werden beim Abgleich
-            zwischen Geräten Ende-zu-Ende verschlüsselt.</p>
+        <li class="project">
+          <div><h3>Luné</h3><p class="kind">Android und iOS, Flutter</p></div>
+          <div class="desc"><p>Ein Zyklus-Tracker, bei dem Datenschutz vorgeht. Gleicht man zwischen Geräten ab, sind die
+            Gesundheitsdaten Ende-zu-Ende verschlüsselt.</p></div>
         </li>
-        <li class="project reveal">
-          <p class="kind">Android und iOS · Flutter</p>
-          <h3>Outside</h3>
-          <p>Sitzbänke im Freien entdecken, teilen und bewerten. Mit Karte, Fotos und Suche in der Umgebung.</p>
+        <li class="project">
+          <div><h3>Outside</h3><p class="kind">Android und iOS, Flutter</p></div>
+          <div class="desc"><p>Sitzbänke im Freien finden, teilen und bewerten, mit Karte, Fotos und Umkreissuche.</p></div>
         </li>
-        <li class="project reveal">
-          <p class="kind">Android · Smart Home</p>
-          <h3>Smart Panel</h3>
-          <p>Macht aus einem Tablet ein Wandpanel fürs Smart Home. Steuerbar über MQTT (etwa openHAB oder
-            Home Assistant) und eine REST-Schnittstelle, mit Bewegungserkennung.</p>
+        <li class="project">
+          <div><h3>Smart Panel</h3><p class="kind">Android, Smart Home</p></div>
+          <div class="desc"><p>Macht aus einem Tablet ein Wandpanel fürs Smart Home. Es lässt sich über MQTT (etwa openHAB
+            oder Home Assistant) und eine REST-Schnittstelle steuern und erkennt Bewegung.</p></div>
         </li>
       </ul>
     </div>
@@ -204,66 +192,44 @@
 
   <section id="workshops">
     <div class="wrap">
-      <div class="ref-head reveal">
-        <div><p class="label">KI-Workshops</p><h2>KI verstehen und nutzen, ohne Fachchinesisch</h2></div>
-        <p class="workshop-text">Was ich in der Entwicklung über KI lerne, gebe ich in Live-Workshops weiter.
-          In kleinen Gruppen, verständlich und mit Blick auf den Datenschutz.</p>
+      <div class="workshop-box">
+        <h2>KI-Workshops</h2>
+        <p>Was ich bei der Entwicklung über KI lerne, gebe ich in Live-Workshops weiter, in kleinen Gruppen und ohne
+          Fachchinesisch. Der Datenschutz kommt dabei nicht zu kurz.</p>
+        <p>Für Einsteiger gibt es einen Online-Kurs zum sicheren Start mit ChatGPT &amp; Co., Vorwissen braucht es keins.
+          Für Unternehmen biete ich einen halbtägigen Workshop fürs Team an, mit Nachweis zur KI-Kompetenz nach
+          Art.&nbsp;4 AI&nbsp;Act.</p>
+        <p><a href="https://si.berry-systems.de/">Alles zu den Workshops auf si.berry-systems.de</a></p>
       </div>
-      <ul class="workshops reveal">
-        <li><b>Für Einsteiger</b><span>Der sichere Start mit ChatGPT &amp; Co. Live online, ohne Vorwissen.</span></li>
-        <li><b>Für Unternehmen</b><span>Halbtags-Workshop für Ihr Team, mit Nachweis zur KI-Kompetenz nach Art.&nbsp;4 AI&nbsp;Act.</span></li>
-      </ul>
-      <a class="btn" href="https://si.berry-systems.de/">Zu den KI-Workshops</a>
     </div>
   </section>
+
+  <hr class="rule">
 
   <section id="ablauf">
-    <div class="wrap">
-      <div class="split">
-        <div><p class="label">Ablauf</p><h2>So arbeiten wir zusammen</h2></div>
-        <ol class="steps">
-          <li class="reveal"><h3>Zuhören</h3><p>Sie zeigen mir, wie Sie heute arbeiten. Vor Ort oder per Video.</p></li>
-          <li class="reveal"><h3>Klein anfangen</h3><p>Erst der Teil, der am meisten bringt. Sie haben früh etwas in der Hand.</p></li>
-          <li class="reveal"><h3>Nachschärfen</h3><p>Ihre Rückmeldungen fließen direkt ein, Rechtliches prüfe ich mit.</p></li>
-          <li class="reveal"><h3>Dranbleiben</h3><p>Nach dem Start halte ich die Software aktuell und bleibe erreichbar.</p></li>
-        </ol>
+    <div class="wrap split">
+      <h2>Wie ich arbeite</h2>
+      <div class="prose">
+        <p>Am Anfang zeigen Sie mir, wie Sie heute arbeiten, vor Ort oder per Video. Dann baue ich zuerst den Teil, der
+          Ihnen am meisten bringt, damit Sie früh etwas in der Hand haben. Ihre Rückmeldungen fließen direkt ein, und
+          rechtliche Fragen prüfe ich mit.</p>
+        <p>Nach dem Start halte ich die Software aktuell, kümmere mich um Sicherheitsupdates und bin da, wenn sich etwas
+          ändert.</p>
+        <p>Daten erhebe ich so wenig wie möglich und verschlüssele sie, wo es nötig ist. KI setze ich nur ein, wo sie
+          Ihnen nutzt.</p>
+        <p>Und falls Sie sich fragen, ob Ihr Vorhaben zu klein ist: wahrscheinlich nicht. Gerade kleine Betriebe haben viel
+          davon, wenn ein Werkzeug genau zu ihren Abläufen passt.</p>
       </div>
     </div>
   </section>
 
-  <section id="fragen">
-    <div class="wrap">
-      <div class="split">
-        <div><p class="label">Fragen</p><h2>Gut zu wissen</h2></div>
-        <div class="faq">
-          <details><summary>Arbeiten Sie nur in der Region?</summary>
-            <p>Nein. Ich sitze in Wiehl im Oberbergischen und arbeite mit Kunden in ganz Deutschland. Die meisten
-              Gespräche laufen per Video, Termine vor Ort sind nach Absprache möglich.</p></details>
-          <details><summary>Ist mein Vorhaben zu klein?</summary>
-            <p>Wahrscheinlich nicht. Gerade kleine Betriebe profitieren von einem Werkzeug, das genau zu ihren Abläufen
-              passt. Nagelfest ist dafür ein gutes Beispiel.</p></details>
-          <details><summary>Was passiert nach dem Start?</summary>
-            <p>Ich halte Ihre Software aktuell, kümmere mich um Sicherheitsupdates und bin da, wenn sich Anforderungen
-              ändern.</p></details>
-          <details><summary>Wie gehen Sie mit Daten und KI um?</summary>
-            <p>So wenig Daten wie möglich, Verschlüsselung wo nötig. KI setze ich nur ein, wo sie Ihnen wirklich nutzt,
-              und Sie entscheiden, was damit passiert.</p></details>
-          <details><summary>Schulen Sie auch Mitarbeiter im Umgang mit KI?</summary>
-            <p>Ja. Für Teams in kleinen und mittleren Unternehmen gibt es einen Halbtags-Workshop mit Nachweis zur
-              KI-Kompetenz nach Art.&nbsp;4 AI&nbsp;Act, für Einsteiger einen Live-Kurs online. Alles Weitere auf
-              <a href="https://si.berry-systems.de/">si.berry-systems.de</a>.</p></details>
-          <details><summary>Wie fangen wir an?</summary>
-            <p>Schreiben Sie mir oder rufen Sie an. Ein paar Sätze genügen: was Sie heute machen und was besser werden
-              soll. Das erste Gespräch ist unverbindlich.</p></details>
-        </div>
-      </div>
-    </div>
-  </section>
+  <hr class="rule">
 
   <section id="kontakt" class="contact">
     <div class="wrap">
-      <p class="label">Kontakt</p>
       <h2>Erzählen Sie mir von Ihrem Vorhaben.</h2>
+      <div class="prose"><p>Ein paar Sätze genügen: was Sie heute machen und was besser werden soll. Das erste Gespräch
+        ist unverbindlich.</p></div>
       <a class="mail" href="mailto:developer@berry-systems.de?subject=Anfrage%20%C3%BCber%20berry-systems.de">developer@berry-systems.de</a>
       <a class="phone" href="tel:+4915678670370">015678 670370</a>
       <p class="small">Tim Militz, Berry Systems, Siefener Str. 28, 51674 Wiehl</p>
@@ -275,10 +241,11 @@
 <footer class="site-foot">
   <div class="wrap">
     <span>© <span id="year">2026</span> Berry Systems</span>
-    <nav><a href="nagelfest/">Nagelfest</a><a href="https://si.berry-systems.de/">KI-Workshops</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+    <nav><a href="nagelfest/">Nagelfest</a><a href="https://si.berry-systems.de/">KI-Workshops</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="datenschutz.html#statistik" data-consent-open>Cookie-Einstellungen</a></nav>
   </div>
 </footer>
 
 <script src="js/site.js"></script>
+<script src="js/consent.js"></script>
 </body>
 </html>
