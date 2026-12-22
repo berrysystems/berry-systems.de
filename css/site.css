@@ -1,24 +1,23 @@
 /* Berry Systems – Webauftritt. Alles lokal: keine externen Schriften, Skripte oder Tracker.
-   Schriften (SIL Open Font License 1.1, siehe fonts/*OFL.txt): Alegreya und Alegreya Sans. */
+   Schrift (SIL Open Font License 1.1, siehe fonts/alegreya-sans-OFL.txt): Alegreya Sans, für Text und Überschriften. */
 
-@font-face { font-family: "Alegreya"; src: url("../fonts/alegreya.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
-@font-face { font-family: "Alegreya"; src: url("../fonts/alegreya-italic.woff2") format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap; }
 @font-face { font-family: "Alegreya Sans"; src: url("../fonts/alegreya-sans.woff2") format("woff2"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Alegreya Sans"; src: url("../fonts/alegreya-sans-medium.woff2") format("woff2"); font-weight: 500 700; font-display: swap; }
 @font-face { font-family: "Alegreya Sans"; src: url("../fonts/alegreya-sans-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("../fonts/alegreya-sans-medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("../fonts/alegreya-sans-bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("../fonts/alegreya-sans-extrabold.woff2") format("woff2"); font-weight: 800; font-display: swap; }
 
 :root {
-  --bg: #F5F1E8;          /* ungebleichtes Papier */
-  --bg-2: #ECE6D9;
-  --text: #22232B;
-  --soft: #45464F;
-  --muted: #6B6A66;
-  --line: #D8D0BF;
+  --bg: #FCFCFB;          /* fast weiß, leicht getönt */
+  --bg-2: #EEF0F7;        /* helles Logo-Blau für Flächen */
+  --text: #1C1E26;
+  --soft: #3F424D;
+  --muted: #646672;
+  --line: #DADCE3;
   --accent: #4D5DAA;      /* Blau aus dem Logo */
   --accent-ink: #FFFFFF;
-  --green: #0A7D68;       /* Blatt aus dem Logo, etwas dunkler für Text */
+  --green: #0A7D68;       /* Blatt aus dem Logo */
   --sans: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
-  --serif: "Alegreya", Georgia, "Times New Roman", serif;
   color-scheme: light;
 }
 
@@ -29,25 +28,25 @@ img { max-width: 100%; height: auto; display: block; }
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: var(--text); text-decoration-color: var(--green); text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-::selection { background: #C9E5DC; }
+::selection { background: #CFD5F0; }
 p { margin: 0 0 1em; }
 strong { font-weight: 600; color: var(--text); }
 
 .wrap { width: 100%; max-width: 1060px; margin: 0 auto; padding: 0 28px; }
 @media (max-width: 640px) { .wrap { padding: 0 20px; } body { font-size: 18.5px; } }
 
-h1, h2, h3 { font-family: var(--serif); font-weight: 500; margin: 0; letter-spacing: -.005em;
+h1, h2, h3 { font-family: var(--sans); font-weight: 800; margin: 0; letter-spacing: -.01em;
   /* Lange deutsche Wörter ("Nutzungsbedingungen") sprengen sonst auf schmalen Handys die Breite. */
   overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; }
-h1 { font-size: clamp(38px, 5.2vw, 60px); line-height: 1.1; }
-h2 { font-size: clamp(30px, 3.4vw, 40px); line-height: 1.15; margin-bottom: 22px; }
-h3 { font-size: 24px; line-height: 1.25; }
+h1 { font-size: clamp(36px, 4.6vw, 54px); line-height: 1.08; }
+h2 { font-size: clamp(28px, 3vw, 36px); line-height: 1.15; margin-bottom: 20px; }
+h3 { font-size: 22px; line-height: 1.25; font-weight: 700; }
 
 /* Kopfzeile */
 .site-head { position: relative; z-index: 20; }
 .site-head .bar { max-width: 1060px; margin: 0 auto; padding: 0 28px; height: 84px; display: flex; align-items: center; gap: 28px; }
 @media (max-width: 640px) { .site-head .bar { padding: 0 20px; height: 72px; } }
-.brand { display: flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; color: var(--text); font: 600 21px var(--serif); }
+.brand { display: flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; color: var(--text); font: 700 21px var(--sans); }
 .brand:hover { color: var(--text); }
 .brand img { width: 24px; height: auto; }
 .menu { margin-left: auto; display: flex; gap: 26px; align-items: center; }
@@ -67,40 +66,32 @@ h3 { font-size: 24px; line-height: 1.25; }
 .btn:hover { background: #3E4C92; color: var(--accent-ink); }
 .textlink { display: inline-flex; align-items: center; min-height: 44px; }
 
-/* Einstieg */
-.hero { padding: 56px 0 88px; }
-.hero h1 { max-width: 14em; }
-.hero h1 em { font-style: italic; color: var(--accent); }
-.hero .lead { font-size: 22px; color: var(--soft); margin: 30px 0 34px; max-width: 31em; }
-.hero .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; }
-@media (max-width: 640px) { .hero { padding: 28px 0 64px; } .hero .lead { font-size: 20px; } }
-/* Platz für ein eigenes Foto neben dem Einstieg (siehe Kommentar in index.html) */
-.hero.with-photo .wrap { display: grid; grid-template-columns: 1.4fr .9fr; gap: 56px; align-items: end; }
-.hero .portrait { margin: 0; }
-.hero .portrait img { border-radius: 2px; }
-.hero .portrait figcaption { font-size: 16px; color: var(--muted); margin-top: 8px; font-style: italic; }
-@media (max-width: 860px) { .hero.with-photo .wrap { grid-template-columns: 1fr; } }
+/* Einstieg: Text links, echtes Bildschirmfoto rechts */
+.hero { padding: 48px 0 80px; }
+.hero .wrap { display: grid; grid-template-columns: 1.5fr 1fr; gap: 64px; align-items: center; }
+.hero h1 { max-width: 13em; }
+.hero .lead { font-size: 21px; color: var(--soft); margin: 24px 0 30px; max-width: 30em; }
+.hero .lead a { color: inherit; }
+.hero .shot { margin: 0; max-width: 300px; justify-self: end; }
+.hero .shot img { border-radius: 10px; border: 1px solid var(--line); }
+.hero .shot figcaption { font-size: 16px; color: var(--muted); margin-top: 8px; }
+@media (max-width: 860px) { .hero .wrap { grid-template-columns: 1fr; gap: 40px; } .hero .shot { justify-self: start; max-width: 200px; } }
+@media (max-width: 640px) { .hero { padding: 24px 0 56px; } .hero .lead { font-size: 19.5px; } }
 
 /* Abschnitte */
 section { padding: 76px 0; }
 @media (max-width: 640px) { section { padding: 56px 0; } }
-.rule { border: 0; border-top: 1px solid var(--line); margin: 0 auto; max-width: 1004px; }
-@media (max-width: 640px) { .rule { margin: 0 20px; } }
+.band { background: var(--bg-2); }
 .prose { max-width: 36em; }
 .prose p { color: var(--soft); }
 .label { font-size: 17px; color: var(--muted); margin-bottom: 10px; } /* nur noch auf Unterseiten */
 .split { display: grid; grid-template-columns: 280px 1fr; gap: 48px; }
 @media (max-width: 900px) { .split { grid-template-columns: 1fr; gap: 16px; } }
 
-/* Warum: schmaler Absatz mit Randnotiz */
-.why { display: grid; grid-template-columns: 1fr 260px; gap: 56px; align-items: start; }
-.why aside { font-family: var(--serif); font-style: italic; font-size: 22px; line-height: 1.4; color: var(--green); border-left: 2px solid var(--green); padding-left: 18px; margin-top: 8px; }
-@media (max-width: 860px) { .why { grid-template-columns: 1fr; gap: 24px; } .why aside { max-width: 24em; } }
-
 /* Leistungen */
 .services { max-width: 40em; }
 .services p { color: var(--soft); margin-bottom: 1.1em; }
-.services p strong { font-family: var(--serif); font-size: 1.1em; font-weight: 600; }
+.services p strong { font-weight: 700; }
 
 /* Referenz */
 .ref-intro { max-width: 36em; color: var(--soft); }
@@ -108,7 +99,7 @@ section { padding: 76px 0; }
 @media (max-width: 900px) { .gallery { grid-template-columns: 1fr 1fr; } .gallery figure:last-child { grid-column: span 2; max-width: 480px; } }
 @media (max-width: 520px) { .gallery { grid-template-columns: 1fr; } .gallery figure:last-child { grid-column: auto; } }
 .gallery figure { margin: 0; }
-.frame { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+.frame { border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
 .frame img { width: 100%; }
 .gallery .pdf { border: 1px solid var(--line); background: #fff; }
 .gallery figcaption { margin-top: 12px; font-size: 17px; color: var(--muted); line-height: 1.45; }
@@ -118,24 +109,17 @@ section { padding: 76px 0; }
 /* Weitere Projekte als schlichte Liste */
 .projects { margin: 32px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
 .project { display: grid; grid-template-columns: 200px 1fr; gap: 6px 32px; padding: 22px 0; border-bottom: 1px solid var(--line); }
-.project h3 { font-size: 24px; }
+.project h3 { font-size: 22px; }
 .project .kind { font-size: 16px; color: var(--muted); margin: 4px 0 0; }
 .project .desc p { color: var(--soft); margin: 0; }
 .project .client { color: var(--text); }
 .project .desc .go { margin-top: 4px; }
 @media (max-width: 700px) { .project { grid-template-columns: 1fr; } }
 
-/* Workshops */
-.workshop-box { background: var(--bg-2); border-radius: 6px; padding: 36px 40px; max-width: 46em; }
-.workshop-box h2 { margin-bottom: 16px; }
-.workshop-box p { color: var(--soft); }
-.workshop-box p:last-child { margin-bottom: 0; }
-@media (max-width: 640px) { .workshop-box { padding: 26px 22px; } }
-
 /* Kontakt */
 .contact h2 { font-size: clamp(32px, 4.4vw, 50px); }
 .contact .prose { margin-bottom: 26px; }
-.contact .mail { display: inline-block; padding-block: 4px; font: 500 clamp(22px, 3.2vw, 34px) var(--serif); overflow-wrap: anywhere; }
+.contact .mail { display: inline-block; padding-block: 4px; font: 700 clamp(22px, 3.2vw, 32px) var(--sans); overflow-wrap: anywhere; }
 .contact .phone { display: flex; align-items: center; width: fit-content; min-height: 44px; margin-top: 6px; font-size: 21px; color: var(--soft); text-decoration: none; }
 .contact .phone:hover { color: var(--accent); }
 .contact p.small { margin-top: 30px; color: var(--muted); font-size: 17px; }
